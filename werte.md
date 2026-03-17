@@ -1,0 +1,40 @@
+# Werte
+
+- gut für meine Familie sorgen
+- den Familienzusammenhalt stärken
+- für ein gemütliches und schönes Zuhause sorgen
+- in der Familie einen vertrauten Umgang pflegen
+- dazu beitragen, dass es in meiner Ehe/Beziehung uns beiden gut geht
+- Zärtlichkeit/Erotik/Sexualität erleben
+- eine liebevolle Beziehung zu meinem (Ehe-)Partner pflegen
+- meinen Kindern ermöglichen, ihre Persönlichkeit zu entfalten
+- meinen Kindern ein Vorbild sein
+- für meine Kinder da sein, wenn sie mich brauchen
+- meine Kinder auf ihrem Weg ins Leben zu unterstützen
+- in freundschaftlichen Beziehungen zuverlässig sein
+- ein offenes Ohr für andere haben
+- andere teilhaben lassen an dem, was in mir vorgeht
+- anderen helfen
+- auf andere Menschen zugehen
+- den Ausgleich suchen zwischen den Interessen der anderen und meinen eigenen
+- kompetent sein
+- Erfolg haben
+- mit Kollegen, Vorgesetzten und Mitarbeitern gut auskommen
+- meinen Horizont erweitern
+- das Leben verstehen
+- neue Kenntnisse und Fähigkeiten erwerben
+- die Welt kennenlernen
+- kreativ sein
+- meine Interessensgebiete pflegen
+- unterhaltsamen Aktivitäten nachgehen
+- in Einklang mit meinem Glauben leben
+- meine Spiritualität entfalten
+- mich als Mensch weiterentwickeln
+- mich in einer Glaubensgemeinschaft einbringen
+- in Einklang mit der Natur leben
+- mich für Schwächere einsetzen
+- mich für gesellschaftliche Belange einsetzen
+- gut informiert sein über das Weltgeschehen
+- für meine körperliche Fitness sorgen
+- mich gut ernähren
+- erholsame und entspannende Dinge tun
